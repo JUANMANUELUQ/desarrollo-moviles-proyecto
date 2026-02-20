@@ -1,0 +1,80 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Files for the Dalvik VM
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+*/build/
+
+# Gradle files
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+gradle-wrapper.jar
+gradlew
+gradlew.bat
+local.properties
+
+# Proguard
+proguard/
+proguard-rules.pro
+
+# Log files
+*.log
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+
+# Keystore files
+*.jks
+*.keystore
+
+# External native build
+.externalNativeBuild/
+.cxx/
+
+# Google Services (Firebase config - optional, remove if you want to versionarlo)
+google-services.json
+
+# Navigation Safe Args
+.navigation/
+
+# Kotlin
+.kotlin/
+*.kotlin_module
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+# Test results
+test-output/
+
+# NDK
+obj/
+
+# Android Studio 3+ cache
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
